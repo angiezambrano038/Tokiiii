@@ -1,0 +1,582 @@
+/*=========================================================
+                    VARIABLES
+=========================================================*/
+
+:root{
+
+    /* Colores */
+
+    --color-negro:#050505;
+    --color-gris:#121212;
+    --color-gris-claro:#1b1b1b;
+
+    --color-blanco:#ffffff;
+
+    --color-principal:#ff2e88;
+    --color-principal-hover:#ff4fa1;
+
+    --color-texto:#d7d7d7;
+
+    /* Bordes */
+
+    --radio:18px;
+
+    /* Sombras */
+
+    --sombra:0 10px 30px rgba(0,0,0,.35);
+
+    /* Transiciones */
+
+    --transicion:.35s ease;
+
+}
+
+
+/*=========================================================
+                    RESET
+=========================================================*/
+
+*{
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--color-negro);
+
+    color:var(--color-blanco);
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+}
+
+
+img{
+    display:block;
+    width:100%;
+}
+
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+ul{
+    list-style:none;
+}
+
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+
+/*=========================================================
+                    CONTENEDOR
+=========================================================*/
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+/*=========================================================
+                    TITULOS
+=========================================================*/
+
+h1,
+h2,
+h3,
+h4{
+
+    font-family:'Bebas Neue',sans-serif;
+
+    letter-spacing:2px;
+
+    font-weight:400;
+
+}
+
+
+section{
+padding:100px 0;
+}
+
+
+/*=========================================================
+                    BOTONES
+=========================================================*/
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    background:var(--color-principal);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:var(--transicion);
+
+}
+
+
+.btn:hover{
+
+    background:var(--color-principal-hover);
+
+    transform:translateY(-3px);
+
+}
+
+
+.btn-outline{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    border:2px solid var(--color-principal);
+
+    transition:var(--transicion);
+}
+.btn-outline:hover{
+background:var(--color-principal);
+}
+
+
+/*=========================================================
+                    HEADER PREMIUM
+=========================================================*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(10,10,10,.80);
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+    transition:.35s;
+
+}
+
+
+.logo{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.navbar{
+
+    height:85px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+.logo img{
+    width:100px;
+    height: 100px;
+    transition:.35s;
+    background:rgba(10, 10, 10, 0.603);
+}
+
+
+.menu{
+
+    display:flex;
+
+    gap:38px;
+
+    list-style:none;
+
+}
+
+
+.menu a{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:500;
+
+    font-size:.96rem;
+
+    letter-spacing:1px;
+
+    transition:.3s;
+
+    padding:6px 0;
+
+}
+.menu a:hover{
+
+    color:var(--color-principal);
+
+}
+
+.menu .active::after{
+
+    width:100%;
+
+}
+.active{
+
+    color:var(--color-principal);
+
+}
+
+
+.menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--color-principal);
+
+    transition:.3s;
+
+}
+.menu a.active::after{
+
+    width:100%;
+
+}
+
+/*=========================================================
+                BOTON HEADER
+=========================================================*/
+
+.nav-btn{
+
+    padding:12px 28px;
+
+    background:var(--color-principal);
+
+    border-radius:50px;
+
+    transition:var(--transicion);
+
+}
+
+
+.nav-btn:hover{
+
+    background:var(--color-principal-hover);
+
+}
+
+
+/*=========================================================
+                    FOOTER
+=========================================================*/
+
+footer{
+
+    background:#090909;
+
+    border-top:1px solid rgba(255,255,255,.05);
+
+    padding:60px 0 30px;
+
+}
+
+
+.footer-contenido{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:40px;
+
+}
+
+
+.footer-logo img{
+
+    width:140px;
+
+}
+
+
+.footer-contenido h3{
+
+    margin-bottom:20px;
+
+}
+
+
+.footer-contenido ul li{
+
+    margin-bottom:12px;
+
+}
+
+
+.footer-contenido a:hover{
+
+    color:var(--color-principal);
+
+}
+
+
+.copy{
+
+    text-align:center;
+
+    margin-top:50px;
+
+    color:#8d8d8d;
+
+    font-size:.9rem;
+
+}
+
+
+/*=========================================================
+                    SCROLLBAR
+=========================================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background:#101010;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--color-principal);
+
+    border-radius:20px;
+
+}
+
+
+/*=========================================================
+                RESPONSIVE
+=========================================================*/
+
+@media(max-width:992px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px 0;
+
+    }
+
+    .menu{
+
+        margin:20px 0;
+
+        gap:20px;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .footer-contenido{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:3rem;
+
+    }
+
+    h2{
+
+        font-size:2.5rem;
+
+    }
+
+    /*=========================================================
+                    BOTONES
+=========================================================*/
+
+.btn{
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    background:var(--color-principal);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    transition:all .35s ease;
+
+    border:2px solid var(--color-principal);
+
+    cursor:pointer;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+
+    background:#ffffff;
+
+    color:#111;
+
+    border-color:#ffffff;
+
+}
+
+.btn:active{
+
+    transform:translateY(-1px);
+
+}
+
+.btn-outline{
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    border:2px solid var(--color-principal);
+
+    color:var(--color-principal);
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:all .35s ease;
+
+}
+
+.btn-outline:hover{
+
+    background:var(--color-principal);
+
+    color:#fff;
+
+}
+
+    .btn-outline{
+
+        padding:14px 28px;
+
+    }
+
+}
+
+
+@media(max-width:576px){
+
+    .menu{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:15px;
+
+    }
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+}

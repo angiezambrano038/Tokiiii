@@ -1,0 +1,179 @@
+/*=========================================================
+                        HERO
+=========================================================*/
+
+.tattoo-hero{
+
+    height:60vh;
+
+    background:
+    linear-gradient(rgba(5,5,5,.70),rgba(5,5,5,.90)),
+    url("../media/tattoo-banner.jpg") center center/cover no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.tattoo-hero h1{
+
+    font-size:6rem;
+
+}
+
+.tattoo-hero p{
+
+    color:var(--color-texto);
+
+    margin-top:15px;
+
+}
+
+
+/*=========================================================
+                    MI ESTILO
+=========================================================*/
+
+.estilos{
+
+    padding:100px 0;
+
+}
+
+.estilos h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.estilos-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+}
+
+.estilo{
+
+    background:var(--color-gris);
+
+    padding:40px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.estilo:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.estilo i{
+
+    font-size:3rem;
+
+    color:var(--color-principal);
+
+    margin-bottom:20px;
+
+}
+
+
+/*=========================================================
+                PROCESO
+=========================================================*/
+
+.proceso{
+
+    background:var(--color-gris);
+
+    text-align:center;
+
+}
+
+.proceso h2{
+
+    margin-bottom:50px;
+
+}
+
+.pasos{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.paso{
+
+    padding:25px;
+
+}
+
+
+/*=========================================================
+                    CTA
+=========================================================*/
+
+.reserva{
+
+    text-align:center;
+
+}
+
+.reserva p{
+
+    max-width:650px;
+
+    margin:20px auto 40px;
+
+}
+
+
+/*=========================================================
+                RESPONSIVE
+=========================================================*/
+
+@media(max-width:900px){
+
+.estilos-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.pasos{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){}
+
+.pasos{
+
+.estilos-grid{
+    grid-template-columns:1fr;
+}
+
+}
+
+.tattoo-hero h1{
+
+font-size:4rem;
+
+}
